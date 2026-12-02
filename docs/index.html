@@ -3,57 +3,31 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="description" content="Helfy ist der persönliche Alltagsassistent im Messenger. Der erste Telegram-Pilot bereitet aus deiner Nachricht eine Kalenderdatei vor.">
-  <meta name="theme-color" content="#122a23">
-  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'self'; img-src 'self'; base-uri 'none'; form-action 'none'; object-src 'none'">
-  <title>Helfy · Kleinere Aufgaben. Freier Kopf.</title>
+  <meta name="description" content="Helfy macht aus deiner Telegram-Nachricht eine Kalenderdatei.">
+  <meta name="theme-color" content="#fdfdfc">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'self'; img-src 'self'; base-uri 'none'; form-action 'none'">
+  <title>Helfy · Dein Assistent im Chat</title>
   <link rel="icon" href="./icon.svg" type="image/svg+xml">
-  <link rel="stylesheet" href="./style.css">
+  <link rel="stylesheet" href="./style.css?v=2">
 </head>
-<body>
-  <a class="skip" href="#content">Zum Inhalt</a>
-  <header class="top wrap">
-    <a class="logo" href="./" aria-label="Helfy Startseite"><img src="./icon.svg" width="36" height="36" alt=""> helfy<span>.</span></a>
-    <nav aria-label="Hauptnavigation"><a href="#ablauf">So geht’s</a><a href="#fragen">Fragen</a><span class="badge">TELEGRAM-PILOT</span></nav>
+<body class="home">
+  <header class="masthead">
+    <a class="wordmark" href="./" aria-label="Helfy, Startseite"><img src="./icon.svg" width="36" height="62" alt=""></a>
+    <nav aria-label="Hauptnavigation">
+      <a href="./info.html#ablauf">So geht’s</a>
+      <a href="./telegram.html">Zugang</a>
+    </nav>
   </header>
-  <main class="wrap" id="content">
-    <section class="hero" aria-labelledby="title">
-      <div>
-        <p class="eyebrow"><span aria-hidden="true"></span> DEIN PERSÖNLICHER ALLTAGSHELFER</p>
-        <h1 id="title">Kleinere Aufgaben.<br><em>Freier Kopf.</em></h1>
-        <p class="sub">Schreib Helfy statt zwischen Apps zu wechseln. Im ersten Pilot wird aus deiner Telegram-Nachricht eine Kalenderdatei zum Importieren.</p>
-        <a class="primary intro-action" href="https://t.me/HelfyTerminBot" rel="noreferrer">Helfy in Telegram öffnen</a>
-        <p class="hero-foot">Privater Testbetrieb. Noch nicht für alle freigeschaltet.</p>
-      </div>
-      <aside class="hero-side" aria-label="Beispiel für einen Telegram-Chat">
-        <p class="kicker">BEISPIEL · IM TELEGRAM-CHAT</p>
-        <div class="sample"><span>Du</span>„Plane Mittagessen am 15.12.2026 um 12:30.“</div>
-        <div class="sample reply"><span>Helfy</span>„Vorbereitet: 15.12.2026, 12:30 Uhr. Zum Eintragen bitte die Datei importieren.“</div>
-        <div class="sample-file"><span aria-hidden="true">▤</span><strong>helfy-termin.ics</strong> <small>Kalenderdatei</small></div>
-        <p class="sample-note">Illustration. Auf dieser Website wird nichts ausgeführt.</p>
-      </aside>
-    </section>
-    <section class="flow" id="ablauf" aria-labelledby="flow-title">
-      <div class="section-title"><p class="kicker">VON DER NACHRICHT ZUM TERMIN</p><h2 id="flow-title">So funktioniert der Pilot</h2></div>
-      <ol class="steps">
-        <li><span class="step-no">01</span><h3>Termin schreiben</h3><p>Nenne Helfy im privaten Telegram-Chat einen Titel, ein Datum und eine Uhrzeit.</p></li>
-        <li><span class="step-no">02</span><h3>Datei erhalten</h3><p>Helfy erstellt eine Kalenderdatei für einen 30-Minuten-Termin in der Zeitzone Europe/Berlin.</p></li>
-        <li><span class="step-no">03</span><h3>Selbst importieren</h3><p>Öffne die Datei in deiner Kalender-App. Erst mit dem Import wird der Termin eingetragen.</p></li>
-      </ol>
-    </section>
-    <section class="channel" aria-label="Verfügbare Messenger">
-      <div><p class="kicker">DER ERSTE KANAL</p><h2>Telegram zuerst. WhatsApp später.</h2><p>Helfy startet als privater Telegram-Pilot. WhatsApp ist geplant, aber noch nicht verfügbar.</p></div>
-      <a class="primary" href="https://t.me/HelfyTerminBot" rel="noreferrer">Zum Telegram-Bot</a>
-    </section>
-    <section class="flow" id="fragen" aria-labelledby="faq-title">
-      <div class="section-title"><p class="kicker">GUT ZU WISSEN</p><h2 id="faq-title">Häufige Fragen</h2></div>
-      <div class="questions">
-        <details><summary>Kann ich Helfy schon nutzen?</summary><p>Der Bot lässt sich in Telegram öffnen. Er antwortet im Pilot nur im verbundenen privaten Chat und nur wenn der Testprozess läuft. Die Website ist keine Anmeldung.</p></details>
-        <details><summary>Hat Helfy Zugriff auf meinen Kalender?</summary><p>Nein. Helfy schickt eine Kalenderdatei zurück. Du entscheidest, ob du sie importierst. Dieser Pilot nutzt feste Eingabemuster, kein KI-Modell.</p></details>
-        <details><summary>Welche Daten werden verarbeitet?</summary><p>Diese Website enthält keine Eingabeformulare, kein Tracking und keinen eingebetteten Messenger. Beim Seitenaufruf kann der Hostinganbieter technische Zugriffsdaten verarbeiten. Über den Link wechselst du zu Telegram; dort gelten die <a href="https://telegram.org/privacy" rel="noreferrer">Datenschutzinformationen von Telegram</a>. Verwende im Pilot keine vertraulichen Termine.</p></details>
-      </div>
-    </section>
+  <main class="letter" id="inhalt">
+    <h1>Helfy ist ein persönlicher Assistent für die kleinen Dinge, die du dir sonst irgendwo notierst.</h1>
+    <p>Du schreibst Helfy in Telegram. Für den Anfang kümmert es sich um Termine. Du sagst, was ansteht und wann.</p>
+    <p>Ein Mittagessen am Freitag, Zahnarzt nächste Woche oder Training am Sonntag: Helfy macht daraus eine <a href="./info.html#ablauf">Datei für deinen Kalender</a>. Du entscheidest, ob du sie einträgst.</p>
+    <p class="endnote"><a href="./telegram.html">Helfy schreiben</a></p>
   </main>
-  <footer class="wrap"><span>Helfy · Telegram-Pilot</span><a href="#fragen">Häufige Fragen</a></footer>
+  <footer class="footer">
+    <span>© 2026 Helfy</span>
+    <a href="./info.html#ablauf">Hilfe</a>
+    <a href="./info.html#datenschutz">Datenschutz</a>
+  </footer>
 </body>
 </html>
