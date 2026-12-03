@@ -1,21 +1,45 @@
 <!doctype html>
 <html lang="de">
 <head>
-  <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="theme-color" content="#faf9f7">
-  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'self'; font-src 'self'; img-src 'self'; base-uri 'none'; form-action 'none'">
-  <title>Zugang · Helfy</title>
-  <link rel="icon" href="./icon.svg" type="image/svg+xml">
-  <link rel="stylesheet" href="./style-v3.css">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#f5f4ed">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'sha256-JvaBBc14oMGzpp7YYAOfVhW0vOYp5pFslUTJy4PElKw='; font-src 'self'; img-src 'self'; base-uri 'none'; form-action 'none'">
+<title>Helfy auf Telegram</title>
+<link rel="icon" href="./icon.svg" type="image/svg+xml">
+<style>
+@font-face{font-family:Source Serif;src:url("./source-serif4.woff2") format("woff2");font-display:swap;font-weight:400}
+*{box-sizing:border-box}
+:root{color:#202722;background:#f5f4ed;font-family:system-ui,sans-serif}
+body{margin:0;min-height:100vh;min-height:100svh;display:grid;grid-template-rows:auto 1fr auto;padding-inline:max(24px,6vw)}
+a{color:inherit;text-underline-offset:.2em}
+a:focus-visible{outline:2px solid #27714c;outline-offset:5px}
+header,footer{width:100%;max-width:65rem;margin:auto;display:flex;align-items:center;justify-content:space-between;gap:12px}
+header{padding:21px 0;border-bottom:1px solid #d5d9cd}
+.brand{font-family:Source Serif,Georgia,serif;font-size:26px;letter-spacing:-.04em;text-decoration:none}
+.tag,footer{font-size:.8125rem;color:#47594e}
+main{text-align:center;align-self:center;justify-self:center;max-width:34rem;width:100%;padding:64px 0 76px}
+h1{font:400 clamp(2.5rem,8vw,4.75rem)/.99 Source Serif,Georgia,serif;letter-spacing:-.048em;margin:0;text-wrap:balance}
+main p{color:#47594e;font-size:1rem;line-height:1.55;margin:22px auto 28px;max-width:25rem;text-wrap:pretty}
+.cta{display:inline-flex;align-items:center;min-height:48px;gap:20px;padding:0 15px;background:#244737;color:#fff;text-decoration:none;border-radius:4px;font-size:.9375rem;font-weight:600}
+.cta:hover{background:#193627}
+footer{padding:16px 0;border-top:1px solid #d5d9cd;min-height:62px}
+footer a{display:inline-flex;align-items:center;min-height:44px}
+</style>
 </head>
-<body class="access">
-  <main class="access-box">
-    <h1>Helfy in Telegram</h1>
-    <p>Der erste Test läuft per Einladung. Eine Anmeldung auf dieser Website ist nicht nötig.</p>
-    <a class="action primary" href="https://t.me/HelfyTerminBot" rel="noreferrer">In Telegram öffnen</a>
-    <a class="action secondary" href="./">Zurück zur Startseite</a>
-    <p class="access-note">Noch nicht öffentlich verfügbar. <a href="./info.html#datenschutz">Datenschutz</a></p>
-  </main>
+<body>
+<header>
+  <a class="brand" href="./" aria-label="Helfy, Startseite">helfy</a>
+  <span class="tag">Privater Test</span>
+</header>
+<main>
+  <h1>Schreib Helfy<br>auf Telegram.</h1>
+  <p>Du hast eine Einladung? Öffne den Chat. Ein Konto auf dieser Website brauchst du nicht.</p>
+  <a class="cta" href="https://t.me/HelfyTerminBot" rel="noreferrer">In Telegram öffnen <span aria-hidden="true">↗</span></a>
+</main>
+<footer>
+  <a href="./">Zur Startseite</a>
+  <a href="./info.html#datenschutz">Datenschutz</a>
+</footer>
 </body>
 </html>
